@@ -1,0 +1,19 @@
+Check the complete nfqws2.conf against the manual excerpt. Verify:
+
+1. Required variables present: ISP_INTERFACE, TCP_PORTS, UDP_PORTS, NFQWS_ARGS, NFQWS_BASE_ARGS, NFQWS_ARGS_QUIC, NFQWS_ARGS_UDP, NFQWS_EXTRA_ARGS.
+2. Fixed infrastructure unchanged: NFQWS_BASE_ARGS, MODE_ALL, MODE_LIST, MODE_AUTO, NFQWS_ARGS_IPSET, POLICY_*, LOG_*, NFQUEUE_NUM, USER, CONFIG_VERSION.
+3. Every blob=<name> used in a lua-desync is either:
+   - a name present in NFQWS_BASE_ARGS via --blob=<name>:, OR
+   - a hex literal starting with 0x.
+4. Ports in --filter-tcp match TCP_PORTS as sets (ignore order). Ranges may use colon or dash; treat 3478:3481 and 3478-3481 as equivalent.
+5. Ports in --filter-udp of NFQWS_ARGS_QUIC and NFQWS_ARGS_UDP are subsets of UDP_PORTS as sets.
+6. strategy=N markers are consecutive within each block (1, 2, ...) with no gaps.
+7. Shell syntax: balanced double quotes, valid variable names, no stray backslashes, no unclosed comments.
+8. lua-desync function names exist in the manual excerpt.
+9. NFQWS_EXTRA_ARGS starts with $ and references $MODE_LIST, $MODE_AUTO, or $MODE_ALL.
+10. IPV6_ENABLED is 0 or 1.
+
+Manual excerpt:
+{manual}
+
+Return strictly JSON according to the schema.

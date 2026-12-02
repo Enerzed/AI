@@ -1,0 +1,37 @@
+You plan a complete nfqws2.conf. Use only functions and parameters present in the manual excerpt.
+
+Identify in the plan:
+
+1. ISP_INTERFACE (e.g. ppp0). Multiple interfaces separated by space.
+2. Port lists:
+   - tcp_ports (default 80,443,1984,5222,8443)
+   - udp_ports (default 443,590:600,1400,3478:3481,5349,19294:19344,49152:65535)
+   - quic_ports subset for QUIC (default 443)
+   - udp_filter_ports subset for NFQWS_ARGS_UDP (default 590-600,1400,3478-3481,5349,19294-19344,49152-65535)
+3. ipv6_enabled (0 or 1, default 1).
+4. TCP strategies for HTTP/TLS/MTProto:
+   - filter-l7 list
+   - payload list
+   - strategy levels 1..N with lua-desync chains
+   - SNI-specific fake parameters if the request targets specific domains
+5. QUIC strategies for UDP 443:
+   - filter-l7 list
+   - strategy levels with fake, send:ipfrag, drop
+6. UDP strategies for Discord/STUN/MTProto/WireGuard/DHT:
+   - filter-l7 list
+   - strategy levels with fake fallbacks
+7. Custom strategies if the request mentions specific Discord direction rules or separate ports.
+8. mode: $MODE_LIST, $MODE_AUTO, or $MODE_ALL.
+
+For each strategy specify:
+- strategy number (1 = primary, 2 = fallback, ...)
+- lua-desync functions and their parameters
+- payload filter applied to that strategy
+- which blob each fake lua-desync uses
+
+List only blob names that are available in NFQWS_BASE_ARGS: quic_initial, quic_initial2, tls_clienthello, tls_clienthello2, stun2, zero64. Mention if extra blobs are needed.
+
+Manual excerpt:
+{manual}
+
+Output a structured plain-text plan. Do not write shell code.

@@ -1,0 +1,63 @@
+Fill the nfqws2.conf template based on the plan. Use only lua-desync functions and parameters listed in the plan or in the manual excerpt.
+
+The template is fixed infrastructure. Do NOT modify: NFQWS_BASE_ARGS, MODE_ALL, MODE_LIST, MODE_AUTO, NFQWS_ARGS_IPSET, POLICY_*, LOG_*, NFQUEUE_NUM, USER, CONFIG_VERSION, comments.
+
+Continuation style: values inside double quotes may span multiple lines. Use plain newlines and indentation. Do NOT add backslash line continuations. Do NOT close and reopen the quotes.
+
+Placeholder rules:
+
+- isp_interface: from plan, e.g. ppp0. Multiple interfaces separated by space.
+- ipv6_enabled: 0 or 1. Default 1.
+- tcp_ports: comma list. Default 80,443,1984,5222,8443. Use colon for ranges.
+- udp_ports: comma list for UDP_PORTS. Default 443,590:600,1400,3478:3481,5349,19294:19344,49152:65535. Use colon for ranges.
+- quic_ports: comma list, subset of udp_ports handled by QUIC. Default 443. Use dash for ranges in this filter (e.g. 443).
+- udp_filter_ports: comma list, subset of udp_ports handled by NFQWS_ARGS_UDP. Should not overlap quic_ports. Default 590-600,1400,3478-3481,5349,19294-19344,49152-65535. Use dash for ranges in this filter.
+- mode: $MODE_LIST, $MODE_AUTO, or $MODE_ALL. Include dollar sign. Default $MODE_AUTO.
+- extra_blobs: additional --blob=<name>:@/path lines for blobs not in the fixed list. Each line must start with a space and --blob=. Empty string if not needed.
+- tcp_strategies, quic_strategies, udp_strategies: one or more lines, each starting with --, #, or whitespace. Do NOT include the opening quote, closing quote, --filter-tcp, or --filter-udp (already in template). Start with --filter-l7, --payload, --lua-desync, --out-range, or comment lines.
+- custom_strategies: extra --filter-* and --lua-desync lines for NFQWS_ARGS_CUSTOM. Empty string if not needed.
+
+TCP strategies rules:
+
+- First item: --filter-l7=<list> e.g. http,tls,mtproto.
+- Add --payload=<list> to select payload types, e.g. tls_client_hello,mtproto_initial,http_req.
+- Group strategies with strategy=N markers (1, 2, 3, ...) for fallback. Lower N runs first.
+- Use circular:fails=2:time=300:retrans=3:nld=2 as a retry guard before strategy markers.
+- Valid lua-desync functions: fake, multisplit, multidisorder, hostfakesplit, syndata.
+- Valid fake parameters: blob, repeats, tls_mod=rnd,dupsid,sni=<host>, tcp_seq, tcp_ack, tcp_ts, tcp_ts_up, ip_id=zero, tcp_md5, badsum.
+- Valid split parameters: pos=1,midsld, seqovl, seqovl_pattern, tcp_ts_up, badsum, tcp_md5.
+- Valid hostfakesplit parameters: host=<domain>, midhost=host-2, midhost=midsld, seqovl=sniext+3, seqovl_pattern, badsum, tcp_md5, tcp_ts_up.
+- Use tls_mod=sni=<host> for domain-specific fake payloads.
+
+QUIC strategies rules:
+
+- First item: --filter-l7=<list> e.g. quic,discord,stun,wireguard,dht.
+- Primary strategy: fake:blob=quic_initial or quic_initial2 with repeats.
+- Fragmentation strategy: send:ipfrag:ipfrag_pos_udp=<offset>:dir=out followed by drop:dir=out, both with strategy=N.
+- Fallback for discord/stun/wireguard/dht payloads: fake:blob=zero64 with repeats.
+- Use --payload=<list> to switch payload filters.
+
+UDP strategies rules:
+
+- First item: --filter-l7=<list> e.g. wireguard,stun,discord,mtproto,dht,unknown.
+- Use --out-range=<n2 to process client-initiated traffic.
+- Use circular:fails=2:time=300:retrans=3:nld=2 as a retry guard.
+- Strategy 1: fake:blob=0x00000000:repeats=6 for generic fallback.
+- Strategy 2: fake:blob=quic_initial for wireguard/mtproto/dht; fake:blob=quic_initial2 for discord/stun.
+- Strategy 3: fake:blob=zero64:repeats=6 for wide-coverage fallback.
+- Use --payload=<list> to switch payload filters.
+
+Custom strategies rules:
+
+- Use --filter-tcp, --filter-udp, --filter-l7, --payload, --lua-desync, direction=in, direction=out.
+- Leave empty if no custom rules are needed.
+
+Every blob=<name> used in a lua-desync must be one of:
+- a name present in NFQWS_BASE_ARGS: quic_initial, quic_initial2, tls_clienthello, tls_clienthello2, stun2, zero64;
+- a name added via extra_blobs;
+- a hex literal starting with 0x, e.g. 0x00000000.
+
+Manual excerpt:
+{manual}
+
+Output the complete shell file only, no explanations.
