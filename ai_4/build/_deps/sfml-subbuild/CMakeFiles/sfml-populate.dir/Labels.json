@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/f42f3f85f8976219ed296bc25e38314a/sfml-populate.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/f52e5b33817a74a1e71965223cd2538b/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}

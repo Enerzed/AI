@@ -1,0 +1,14 @@
+# Target labels
+ imgui-populate
+# Source files and their labels
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/f62611ec78799e475e30359b38a27cbf/imgui-populate.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/946e6d1a5b03c3d515c84ec274cde973/imgui-populate-complete.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-build.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-configure.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-download.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-install.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-mkdir.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-patch.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-test.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-update.rule

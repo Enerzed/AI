@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\0b632e784ed7c1d3fd6923152561a605\sfml-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\f52e5b33817a74a1e71965223cd2538b\sfml-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\f42f3f85f8976219ed296bc25e38314a\sfml-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\sfml-subbuild\CMakeFiles\sfml-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2007DAEA-3789-315E-953C-81A5813D50C7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

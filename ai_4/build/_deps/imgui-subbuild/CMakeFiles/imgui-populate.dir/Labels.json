@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/f62611ec78799e475e30359b38a27cbf/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/946e6d1a5b03c3d515c84ec274cde973/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/laske/Desktop/\u041b\u0430\u0431\u044b/\u0414\u0440\u0443\u0433\u043e\u0435/prac/YAHOO/build/_deps/imgui-subbuild/CMakeFiles/02e32fa6ebcf1dc671e76916730b9125/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

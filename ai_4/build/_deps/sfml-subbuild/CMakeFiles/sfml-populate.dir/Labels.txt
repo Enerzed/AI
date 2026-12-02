@@ -1,0 +1,14 @@
+# Target labels
+ sfml-populate
+# Source files and their labels
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/f42f3f85f8976219ed296bc25e38314a/sfml-populate.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/f52e5b33817a74a1e71965223cd2538b/sfml-populate-complete.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-build.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-configure.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-download.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-install.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-mkdir.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-patch.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-test.rule
+C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/sfml-subbuild/CMakeFiles/0b632e784ed7c1d3fd6923152561a605/sfml-populate-update.rule

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-sfml-subbuild\CMakeFiles\e05a31f3509dc2e94b28b34f18479e11\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2480F32B-A46D-3E2F-B2F4-6841C61B9C94}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

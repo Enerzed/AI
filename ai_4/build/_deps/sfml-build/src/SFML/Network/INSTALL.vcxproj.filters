@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\CMakeFiles\8e07cda2110c410556ad0ab784407d9f\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EB5FE83C-8060-307D-9B57-049418D56FB8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

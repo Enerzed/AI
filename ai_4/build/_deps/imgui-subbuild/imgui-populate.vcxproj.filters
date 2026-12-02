@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\02e32fa6ebcf1dc671e76916730b9125\imgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\946e6d1a5b03c3d515c84ec274cde973\imgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\f62611ec78799e475e30359b38a27cbf\imgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\laske\Desktop\Лабы\Другое\prac\YAHOO\build\_deps\imgui-subbuild\CMakeFiles\imgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{229615B8-7DB4-3BA4-8723-2642845528C8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

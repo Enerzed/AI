@@ -1,0 +1,10 @@
+^C:\USERS\LASKE\DESKTOP\ЛАБЫ\ДРУГОЕ\PRAC\YAHOO\BUILD\_DEPS\IMGUI-SFML-SUBBUILD\CMAKEFILES\E05A31F3509DC2E94B28B34F18479E11\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-sfml-subbuild -BC:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-sfml-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/laske/Desktop/Лабы/Другое/prac/YAHOO/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
